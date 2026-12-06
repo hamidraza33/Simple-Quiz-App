@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-color: navy;
+}
+.app{
+    background-color: white;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.app h1{
+    font-size: 25px;
+    color: black;
+    font-weight: 600;
+    border-bottom: 1px solid black;
+    padding-bottom: 30px;
+}
+
+.quiz{
+    padding: 20px 0;
+}
+
+.quiz h2{
+    font-size: 25px;
+    color: black;
+    
+}
+
+.btn{
+    background-color: white;
+    color: black;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+}
+
+.btn:hover:not([disabled]){
+    background-color: black;
+    color: white;
+}
+.btn:disabled{
+    cursor: no-drop;
+}
+#next-btn{
+    background-color: black;
+    color: white;
+    margin: 20px auto 0;
+    font-weight: 500;
+    cursor: pointer;
+    display: block;
+    width: 150px;
+    border: 0;
+    border-radius: 4px;
+}
+
+.correct{
+    background: green
+}
+.incorrect{
+    background: red;
+}
